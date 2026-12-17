@@ -15,3 +15,4 @@ console.log("Средний балл группы:", calculateAverage(grades));
 console.log("Лучший студент:", findTopStudent(grades));
 console.log("Список должников:", filterFailed(grades, 60));
 console.log("Итоговый массив с буквенными оценками:", addLetterGrade(grades));
+javascript
