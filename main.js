@@ -16,3 +16,4 @@ console.log("Лучший студент:", findTopStudent(grades));
 console.log("Список должников:", filterFailed(grades, 60));
 console.log("Итоговый массив с буквенными оценками:", addLetterGrade(grades));
 javascript
+// Изменение для Pull Request
